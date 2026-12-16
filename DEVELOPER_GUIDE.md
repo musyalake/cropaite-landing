@@ -229,18 +229,18 @@ version: 1.0.0+1
 ## 5. HOW TO CUSTOMISE THE WEBSITE
 
 ### Change the contact email
-Search for `hello@cropaite.com` in all files and replace with your real email.
+Search for `cropaite@gmail.com` in all files and replace with your real email.
 
 ### Change the phone number
-Search for `0741473833` and replace with your real number.
+Search for `+254 706 861 496` and replace with your real number.
 
 ### Update the APK install instructions
 In `index.html`, find the text about enabling "Install from unknown sources" 
 and update it if needed for your target Android version.
 
-### Change pilot status tags
-In `index.html`, find the section with `tag-live`, `tag-building`, `tag-roadmap` 
-tags. Update them as you complete features:
+### Change the "What's in the app" tags
+In `index.html`, find the section with the `tag-live` (available now) and `tag-next` (coming next) 
+tags. Move a feature to `tag-live` when it ships:
 ```html
 <!-- Change this: -->
 <span class="tag tag-building">⚙ Task Management — Building</span>
@@ -292,8 +292,8 @@ async def contact(data: dict):
 ## 7. CHECKLIST BEFORE GOING LIVE
 
 - [ ] Replace `[DD/MM/YYYY]` with real effective dates in privacy.html and terms.html
-- [ ] Replace placeholder phone `+254 700 000 000` with your real number  
-- [ ] Replace `hello@cropaite.com` with your real email if different
+- [ ] Replace placeholder phone `+254 706 861 496` with your real number  
+- [ ] Replace `cropaite@gmail.com` with your real email if different
 - [ ] Add your real APK file named `cropaite.apk` (or update version.json `apk_url`)
 - [ ] Add your ODPC registration number in privacy.html once registered
 - [ ] Test all navigation links work correctly
